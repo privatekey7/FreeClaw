@@ -155,3 +155,8 @@ FreeClaw/
 
 **Какой хостинг выбрать?**
 Любой с Ubuntu 20/22/24. От $4/мес. Рекомендуем [Immers Cloud](https://immers.cloud/signup/r/20200424-7724799-680/) — при регистрации по реф. ссылке сразу **+20% к первому пополнению**. Также подойдут: Hetzner CX22, DigitalOcean Droplet, Timeweb Cloud.
+
+## Автор
+
+Канал в Telegram: [@privatekey_ai](https://t.me/privatekey_ai) — Claude Code, ИИ-агенты и новые нейросети на практике.
+Вопросы и предложения — в [чате канала](https://t.me/privatekey_ai_chat).
